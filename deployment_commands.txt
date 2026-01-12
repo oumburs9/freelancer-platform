@@ -1,0 +1,129 @@
+# Docker Deployment Commands for Freelancer Platform
+
+## Prerequisites
+- You have already zipped the folder
+- SSH access to server: root@31.97.119.212
+- Password: Ju5tl0gin@123
+- Deployment port: 2022
+
+## Step-by-Step Deployment
+
+### 1. Upload the ZIP file to server
+```bash
+# From your local machine (Windows PowerShell)
+scp freelancer_platform.zip root@31.97.119.212:/root/
+```
+
+### 2. SSH into the server
+```bash
+ssh root@31.97.119.212
+# Password: Ju5tl0gin@123
+```
+
+### 3. Extract and prepare the application
+```bash
+# Extract the zip file
+cd /root
+unzip -o freelancer_platform.zip
+cd freelancer_platform
+
+# Create necessary directories
+mkdir -p backend/db backend/uploads
+```
+
+### 4. Build the Docker image
+```bash
+docker build -t freelancer-platform .
+```
+
+### 5. Stop any existing container (if redeploying)
+```bash
+docker stop freelancer-app 2>/dev/null || true
+docker rm freelancer-app 2>/dev/null || true
+```
+
+### 6. Run the Docker container
+```bash
+docker run -d \
+  --name freelancer-app \
+  -p 2022:5000 \
+  -v /root/freelancer_platform/backend/db:/app/db \
+  -v /root/freelancer_platform/backend/uploads:/app/uploads \
+  --restart unless-stopped \
+  freelancer-platform
+```
+
+### 7. Verify deployment
+```bash
+# Check if container is running
+docker ps | grep freelancer-app
+
+# Check logs
+docker logs freelancer-app
+
+# Test the application
+curl http://localhost:5000
+```
+
+### 8. Access the application
+Open in browser: `http://31.97.119.212:2022`
+
+## Useful Commands
+
+### View logs
+```bash
+docker logs -f freelancer-app
+```
+
+### Restart the application
+```bash
+docker restart freelancer-app
+```
+
+### Stop the application
+```bash
+docker stop freelancer-app
+```
+
+### Update deployment (after code changes)
+```bash
+# Upload new zip
+# Then on server:
+cd /root
+unzip -o freelancer_platform.zip
+cd freelancer_platform
+docker build -t freelancer-platform .
+docker stop freelancer-app
+docker rm freelancer-app
+docker run -d --name freelancer-app -p 2022:5000 -v /root/freelancer_platform/backend/db:/app/db -v /root/freelancer_platform/backend/uploads:/app/uploads --restart unless-stopped freelancer-platform
+```
+
+## Troubleshooting
+
+### If port 2022 is already in use
+```bash
+# Find what's using the port
+lsof -i :2022
+# Or
+netstat -tulpn | grep 2022
+
+# Kill the process if needed
+kill -9 <PID>
+```
+
+### If Docker is not installed
+```bash
+# Install Docker
+curl -fsSL https://get.docker.com -o get-docker.sh
+sh get-docker.sh
+```
+
+### Check disk space
+```bash
+df -h
+```
+
+### Clean up old Docker images
+```bash
+docker system prune -a
+```

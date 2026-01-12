@@ -1,0 +1,3 @@
+"Sentence from file with quotes"
+Second sentence without quotes
+'Single quoted sentence'

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "admin_001",
+    "email": "admin@vcas.com",
+    "password": "admin1234",
+    "role": "ADMIN",
+    "name": "Super Admin"
+  },
+  {
+    "id": "c7d19199-1325-4f84-983c-2f569c08dc73",
+    "email": "",
+    "password": "",
+    "role": "FREELANCER",
+    "name": "Freelancer"
+  },
+  {
+    "id": "8cfb7513-afb6-49b8-ba2f-77a8138e1d58",
+    "email": "zwaseem298@gmail.com",
+    "password": "waseem1234",
+    "role": "FREELANCER",
+    "name": "Freelancer"
+  },
+  {
+    "id": "b07590b8-434f-47fd-9312-e920fca6beef",
+    "email": "alice@vcas.com",
+    "password": "admin1234",
+    "role": "FREELANCER",
+    "name": "Freelancer"
+  },
+  {
+    "id": "e9b22e25-c118-4c16-90ef-056e6d37fe59",
+    "email": "omar@gmail.com",
+    "password": "omar1234",
+    "role": "FREELANCER",
+    "name": "Freelancer"
+  },
+  {
+    "id": "c4ad0604-32b1-4a68-b88d-5a9ad19af8f8",
+    "email": "zwaseem298@gmail.com",
+    "password": "Waseem12",
+    "role": "FREELANCER",
+    "name": "Freelancer"
+  },
+  {
+    "id": "86f31964-ec2f-4ea5-80e6-b34510571386",
+    "email": "omar@gmail.com",
+    "password": "waseem1234",
+    "role": "FREELANCER",
+    "name": "Freelancer"
+  },
+  {
+    "id": "98689906-e203-4634-ba55-839e7bc14b5a",
+    "email": "test@rat.com",
+    "password": "1234",
+    "role": "FREELANCER",
+    "name": "test"
+  },
+  {
+    "id": "f1e54dea-6d1c-4a91-a12c-bde8851df25d",
+    "email": "jabir@jabir.com",
+    "password": "123123",
+    "role": "FREELANCER",
+    "name": "jabir"
+  }
+]

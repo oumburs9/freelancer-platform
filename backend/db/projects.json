@@ -1,0 +1,542 @@
+[
+  {
+    "id": "484607ce-1b4a-4dae-979a-c8c18e7bf81b",
+    "name": "Final",
+    "freelancerName": "Open Pool",
+    "dueDate": "2026-01-12",
+    "clipRequests": [
+      {
+        "id": "9c5b06fe-358e-4bdd-8463-e1fc548ef94d",
+        "sentence": "A tingling feeling in my toes \u2192 find a clip",
+        "notes": "",
+        "status": "SUBMITTED",
+        "submissions": [
+          {
+            "id": "a21f8146-076d-4121-8dc9-ef3fc5a067be",
+            "createdAt": "2026-01-12 14:40",
+            "fileName": "clip.mp4",
+            "url": "/api/uploads/ab069953-0d4e-4b2e-965d-a752b22ec6e0_clip.mp4",
+            "freelancerId": "98689906-e203-4634-ba55-839e7bc14b5a",
+            "freelancerName": "test",
+            "freelancerEmail": "test@rat.com",
+            "freelancerNote": "please change",
+            "adminDecision": "CHANGES_REQUESTED",
+            "adminComment": "please change from admin\n"
+          },
+          {
+            "id": "d12d678c-725a-4f84-987c-b9924cf77f2a",
+            "createdAt": "2026-01-12 16:06",
+            "fileName": "Screencast_from_2026-01-12_16-04-39.webm",
+            "url": "/api/uploads/450ab221-0db3-442c-88df-6bea99677ac3_Screencast_from_2026-01-12_16-04-39.webm",
+            "freelancerId": "f1e54dea-6d1c-4a91-a12c-bde8851df25d",
+            "freelancerName": "jabir",
+            "freelancerEmail": "jabir@jabir.com",
+            "freelancerNote": "screen cast\n",
+            "adminDecision": "PENDING",
+            "adminComment": ""
+          }
+        ]
+      },
+      {
+        "id": "18c11577-42b8-44d6-903e-b1e0b91fe018",
+        "sentence": "walking barefoot on broken glass \u2192 find a clip",
+        "notes": "",
+        "status": "SUBMITTED",
+        "submissions": [
+          {
+            "id": "506b7bea-7cc5-4cbc-89b5-969917c72e48",
+            "createdAt": "2026-01-12 14:41",
+            "fileName": "clip.mp4 (Deleted by Admin)",
+            "url": "",
+            "freelancerId": "98689906-e203-4634-ba55-839e7bc14b5a",
+            "freelancerName": "test",
+            "freelancerEmail": "test@rat.com",
+            "freelancerNote": "delete",
+            "adminDecision": "CHANGES_REQUESTED",
+            "adminComment": ""
+          }
+        ]
+      },
+      {
+        "id": "4b99c711-0d1f-492a-be90-1a0c7f7c9187",
+        "sentence": "always worse at night \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "2bba67f0-3c66-4c48-b1ce-6ee1c5f8d794",
+        "sentence": "I couldnt stand anything touching my feet\u2014not even a bed sheet \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "5a39fe75-21d1-43b9-b63b-10bffc05fda6",
+        "sentence": "Id sleep with them hanging off the end of the bed \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "afb2ba5b-1421-4aae-9989-43ed34dab8c9",
+        "sentence": "Id be up at 2 AM or 3 AM, walking up and down my kitchen \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "75561d4a-a44b-4cf6-b563-52f8693de893",
+        "sentence": "The exhaustion was terrible \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "6f809c38-3bf6-4fa4-9b68-2cfe1c530ccd",
+        "sentence": "doctors kept prescribing things \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "227653d9-0268-42c6-b3a1-22666127120f",
+        "sentence": "Gabapentin \u2192 find a clip",
+        "notes": "",
+        "status": "SUBMITTED",
+        "submissions": [
+          {
+            "id": "4de89aca-b61b-42a9-9a33-b7c75d6d9ed1",
+            "createdAt": "2026-01-12 16:08",
+            "fileName": "Screencast_from_2026-01-12_16-04-39.webm",
+            "url": "/api/uploads/25f7b5dc-daa5-4e6f-8021-17f5234a7b71_Screencast_from_2026-01-12_16-04-39.webm",
+            "freelancerId": "f1e54dea-6d1c-4a91-a12c-bde8851df25d",
+            "freelancerName": "jabir",
+            "freelancerEmail": "jabir@jabir.com",
+            "freelancerNote": "hh",
+            "adminDecision": "PENDING",
+            "adminComment": ""
+          }
+        ]
+      },
+      {
+        "id": "ee20e658-94ef-404b-b4eb-d7f2f45f1b48",
+        "sentence": "the dizziness started \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "3cccc5ea-eabe-4447-a04e-3d874ac7836e",
+        "sentence": "suddenly lose my balance \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "52cd34be-836d-4673-b369-f342e5f943bd",
+        "sentence": "Had to grip onto furniture \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "e56a624b-8583-40b5-9094-2ff861bc775c",
+        "sentence": "afraid of falling and breaking something \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "adef23bc-bcd8-48d3-bcb5-d6815dae8781",
+        "sentence": "I couldnt think straight \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "638a81a0-07ff-49d0-8a1f-c1099177e679",
+        "sentence": "forget what I was saying halfway through \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "8ce16057-01ce-4dfa-8d87-308e078d31bf",
+        "sentence": "I couldnt drive\u2014the brain fog made it dangerous \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "700fbce4-6afd-431d-8332-cda3c48fb6c8",
+        "sentence": "Couldnt manage my own bills \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "dd9eb0e2-8d0d-45e6-818e-2aa848762284",
+        "sentence": "pregabalin \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "0616a151-7e2d-43bc-8933-e13f4f3f3345",
+        "sentence": "I gained 10 kilos \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "e58e6d13-7e2a-42ca-b8e6-aaf8b7d15f2d",
+        "sentence": "the burning didnt even stop \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "10981f5d-b92b-427f-95d5-76f8c1a1c29d",
+        "sentence": "compression socks from Amazon\u2014\u00a315 \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "ce0fb645-9996-4f33-a98f-21c435e36af4",
+        "sentence": "They just squeezed everything equally tight \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "7379e87c-25ce-4b55-80d5-51bbb17d2d11",
+        "sentence": "lost their tightness after three washes \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "2086eca8-bf2b-4c77-ab7b-1792916d9800",
+        "sentence": "only 25% of neuropathy patients get even 50% pain relief \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "9c1c2820-59e5-4979-bedd-afadc5ebfc8a",
+        "sentence": "50% quit within 12 weeks \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "f8532b33-b4be-447b-84ce-9b386bf1da9c",
+        "sentence": "I was on my computer searching \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "0d16ce9c-1c73-4437-9939-9a3c03e67a10",
+        "sentence": "Research in the Journal of Neuroscience \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "3a82daa0-5a47-4180-936c-26d873e4ca73",
+        "sentence": "nerves suffocating. They werent getting oxygen \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "bbfd796d-7807-4091-81ce-99f5f0f9768c",
+        "sentence": "Blood flow was too weak \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "5ce21040-6b14-427d-8b9f-ebc7b7490a23",
+        "sentence": "as we age, circulation gets worse \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "d6229d30-33ad-4a95-88b2-e8d4384911a7",
+        "sentence": "your feet suffer first. Theyre furthest from the heart \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "0f291dd8-788e-4c33-b18c-c26da0d4bc9a",
+        "sentence": "high blood sugar shrinks blood vessels \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "99879195-b23a-4727-b6d6-4c5340411b2b",
+        "sentence": "Your nerve cells suffocate \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "5ce51f84-d98d-40ff-8383-a20c9661be12",
+        "sentence": "86,000 people in the UK have foot amputations every year \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "f66240d6-232f-415e-b49b-f0c50fa15b34",
+        "sentence": "75% of them could have been prevented \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "8c4b2429-3396-4215-a666-556f0a0e2bb2",
+        "sentence": "The medications? They just quiet the pain \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "4bfe3135-d1f9-4896-bf90-882b4184b970",
+        "sentence": "FlowFit kept coming up \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "4d7c4a35-b99d-4c1f-aa27-ad935fd38496",
+        "sentence": "FlowFit is specifically designed for neuropathy \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "fe8726f5-2e32-4bc3-ba7e-6f6a21f9a32c",
+        "sentence": "5-Zone Compression Technology \u2192 find a clip",
+        "notes": "",
+        "status": "SUBMITTED",
+        "submissions": [
+          {
+            "id": "d99f3e47-a738-4df5-b2d7-a30fb0489bb0",
+            "createdAt": "2026-01-12 16:12",
+            "fileName": "Screencast_from_2026-01-12_16-04-39.webm",
+            "url": "/api/uploads/25986096-2e3c-401a-badd-ee0a7022337c_Screencast_from_2026-01-12_16-04-39.webm",
+            "freelancerId": "f1e54dea-6d1c-4a91-a12c-bde8851df25d",
+            "freelancerName": "jabir",
+            "freelancerEmail": "jabir@jabir.com",
+            "freelancerNote": "hhh",
+            "adminDecision": "PENDING",
+            "adminComment": ""
+          }
+        ]
+      },
+      {
+        "id": "63c64a87-820f-477e-8caa-f3d13084efe4",
+        "sentence": "Five separate compression zones \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "de1d6f09-dfcc-4db8-b177-a6a99b97a44f",
+        "sentence": "Each one applies a different amount of pressure \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "e5666bcf-b72d-49bc-aa80-a74adbb2c74f",
+        "sentence": "targets the specific blood vessels \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "94944792-d44c-42e1-890f-0db84368435f",
+        "sentence": "Generic compression socks just squeeze your whole foot the same way \u2192 find a clip",
+        "notes": "",
+        "status": "SUBMITTED",
+        "submissions": [
+          {
+            "id": "ce988b73-eb2d-4f51-98a4-699104cb0f40",
+            "createdAt": "2026-01-12 16:16",
+            "fileName": "Screencast_from_2026-01-12_16-04-39.webm",
+            "url": "/api/uploads/4d49b2a6-70e7-4e84-91eb-c9cd52f9f465_Screencast_from_2026-01-12_16-04-39.webm",
+            "freelancerId": "f1e54dea-6d1c-4a91-a12c-bde8851df25d",
+            "freelancerName": "jabir",
+            "freelancerEmail": "jabir@jabir.com",
+            "freelancerNote": "sdfghjkl;",
+            "adminDecision": "PENDING",
+            "adminComment": ""
+          }
+        ]
+      },
+      {
+        "id": "e5a72368-d737-4143-beaf-13d4fd0208e1",
+        "sentence": "Theyre made for swelling. Or long flights. Not for neuropathy \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "0e97c5ec-ecf3-44f1-b51e-9967488da49e",
+        "sentence": "FlowFit uses medical-grade compression\u201415 to 20 mmHg \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "e9ca9264-06d2-4cae-8cc9-c11f0ec24381",
+        "sentence": "proven safe for diabetics \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "c35786b2-7d99-4450-bd17-939a21c0c037",
+        "sentence": "You just slip them on in the morning \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "39a9ed04-41f2-4a19-974b-41c420b3030b",
+        "sentence": "They work all day, all night \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "7f4c00db-000e-4b80-9c0c-8d06a9ec56d1",
+        "sentence": "constantly getting blood flowing to your nerves \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "f22405d8-006b-4e00-a345-fd1169832bb2",
+        "sentence": "It restores blood flow to the nerves \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "baef6509-b4a2-44ea-96ff-cfd5f0353c4b",
+        "sentence": "I ordered them \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "f4148d99-03e9-4bdf-93ab-db115b953837",
+        "sentence": "The first morning I put them on \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "4765b6b6-2f0b-4f9c-8420-46e616ad461f",
+        "sentence": "I could feel the compression\u2014supportive, not tight \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "cb05514d-842e-4e09-999f-ae5e37fa7a4e",
+        "sentence": "Within three days, the burning was 70% better \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "9b109c62-422f-4975-a16b-f20e27110546",
+        "sentence": "I woke up at 7 AM. In my bed. Id slept through the night \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "4cd07cbc-f586-427e-92f2-a35353a31062",
+        "sentence": "I was back in my garden, tending to my roses \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "0a06be21-ded7-4d51-b071-f90c090e9c74",
+        "sentence": "I didnt want to end up in a wheelchair \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "3411a39d-4918-44ff-898b-0f0f852dd85e",
+        "sentence": "the burning stopped \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "f58e90ec-9505-4b23-b1be-e9e0f48d8ca2",
+        "sentence": "you could sleep through the night \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "ca17b97e-3a49-4b84-81bd-a298e39252d0",
+        "sentence": "FlowFit comes with a 90-day money-back guarantee \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "ce84ea88-0f8a-45ad-a8bb-ab1f301b8582",
+        "sentence": "Over 30,000 people have found relief \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      },
+      {
+        "id": "e5e9115a-55c8-42bd-8dbe-d0c42d6f9890",
+        "sentence": "You deserve to sleep again \u2192 find a clip",
+        "notes": "",
+        "status": "NOT_STARTED",
+        "submissions": []
+      }
+    ],
+    "createdAt": "2026-01-12T13:34:39.138849",
+    "messages": [
+      {
+        "id": "2924eee4-d32b-4adb-b0d8-66f5920b7e2f",
+        "sender": "Admin",
+        "text": "Your clip for 'A tingling feeling in my toes ...' was deleted. Your clip doesn\u2019t match our requirements please remember the following:\n\n\u2022 Straight to the point: the clip should immediately show the action/idea we\u2019re illustrating (no long intro, no slow buildup).\n- 4:5 Aspect Ratio\n- Duration: 3-20 seconds\n- Has no text on the video\n- Has no watermark on the video",
+        "timestamp": "2026-01-12T13:35:28.593366"
+      },
+      {
+        "id": "5fc6a79f-122e-473a-a660-78580c134ff5",
+        "sender": "Admin",
+        "text": "Your clip for 'walking barefoot on broken gla...' was deleted. Your clip doesn\u2019t match our requirements please remember the following:\n\n\u2022 Straight to the point: the clip should immediately show the action/idea we\u2019re illustrating (no long intro, no slow buildup).\n- 4:5 Aspect Ratio\n- Has no text on the video\n- Has no watermark on the video",
+        "timestamp": "2026-01-12T14:41:27.049606"
+      },
+      {
+        "id": "77fe7c93-3159-4130-a2b5-72fad8e47685",
+        "sender": "jabir",
+        "message": "uploaded",
+        "createdAt": "2026-01-12 16:07"
+      }
+    ]
+  }
+]

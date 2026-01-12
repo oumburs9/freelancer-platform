@@ -1,0 +1,10 @@
+# Exclude node_modules and other unnecessary files
+backend/db/
+backend/uploads/
+backend/__pycache__/
+frontend/node_modules/
+frontend/dist/
+.git/
+*.pyc
+*.log
+.DS_Store
